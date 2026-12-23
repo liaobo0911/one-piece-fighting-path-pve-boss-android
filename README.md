@@ -1,8 +1,8 @@
-# PVE Combo Android
+# 《航海王热血航线》PVE BOSS 战自动化助手（Android）
 
-面向《航海王热血航线》固定 BOSS 战的非官方 Android 连招助手。首个验证设备为 Xiaomi 15，系统为 HyperOS 4。
+这款非官方 Android 应用专为《航海王热血航线》的固定 BOSS 战设计，计划通过局部图像识别判断技能状态，按玩家编排的顺序自动连招和换人，直至战斗结束。首个验证设备为 Xiaomi 15，系统为 HyperOS 4。
 
-**当前处于方案验证阶段，尚无可安装版本。** 进度见 [Issues](https://github.com/liaobo0911/pve-combo-android/issues)。
+**当前处于方案验证阶段，尚无可安装版本。** 进度见 [Issues](https://github.com/liaobo0911/one-piece-fighting-path-pve-boss-android/issues)。
 
 ## 第一版目标
 
